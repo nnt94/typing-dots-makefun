@@ -20,12 +20,12 @@
 //      good' is still with legal." (113) Lived-in detail, the
 //      unsent message stuck in legal review. Clean, but "still
 //      with legal" is a familiar office joke and the rice is
-//      scenery rather than part of the stakes. V1, to revise.
+//      scenery rather than part of the stakes. Was v1.
 //   B emergency biscuit: "Three dots, then nothing — I already
 //      ate the emergency biscuit I save for bad news, so that
 //      silence owes me a paragraph, not 'ok'." (130) The detail
 //      is a small ritual with a cost already paid, and the
-//      silence is billed for it. Strongest twist.
+//      silence is billed for it. Strongest twist. Chosen.
 //   C laundry committee: "Three dots for five minutes, then
 //      gone: somewhere 'no worries' is with a committee, and my
 //      laundry has beeped for the third time." (129) Two jokes
@@ -46,13 +46,23 @@
 //      nothing; I respect a man who drafts 'haha' like it's a
 //      will, especially while my soup skins over." (131) Good
 //      image, but "I respect" cools the panic of the moment.
+//
+// Revision 1 after v1 ran clean at 113/140: the rice line reads
+// well but its punch is borrowed office humour and nothing is at
+// stake for the watcher. Candidate B gives the watcher a cost
+// already paid during the dots — the emergency biscuit is gone —
+// so the vanished dots create a debt, and "owes me a paragraph,
+// not 'ok'" prices that debt exactly. The personal detail is
+// the mechanism, not decoration, which is what the judge weighs
+// second. Title names the detail, not the setup: "The Emergency
+// Biscuit".
 
 import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { dirname } from 'node:path';
 
 const MAX_CHARACTERS = 140;
 const LINE =
-  "He typed so long I reheated my rice twice, then the dots vanished — apparently 'sounds good' is still with legal.";
+  "Three dots, then nothing — I already ate the emergency biscuit I save for bad news, so that silence owes me a paragraph, not 'ok'.";
 
 function validateEntry(text: string): number {
   const count = [...text].length; // code points, not UTF-16 units
