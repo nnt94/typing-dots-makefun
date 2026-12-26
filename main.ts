@@ -56,13 +56,22 @@
 // the mechanism, not decoration, which is what the judge weighs
 // second. Title names the detail, not the setup: "The Emergency
 // Biscuit".
+//
+// Revision 2 after reading revision 1 aloud at 130/140: the
+// biscuit needs time to be eaten, and "already" is filler doing
+// that job weakly. Naming the duration instead — "Three dots,
+// four minutes, then nothing" — pins the exact moment the brief
+// asks for, makes the biscuit plausible, and gives the opening a
+// staccato count that mirrors staring at the screen. Dropping
+// "already" pays for it. Final line 136/140, punch still last,
+// nothing left to cut without losing the debt or the 'ok'.
 
 import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { dirname } from 'node:path';
 
 const MAX_CHARACTERS = 140;
 const LINE =
-  "Three dots, then nothing — I already ate the emergency biscuit I save for bad news, so that silence owes me a paragraph, not 'ok'.";
+  "Three dots, four minutes, then nothing — I ate the emergency biscuit I save for bad news, so that silence owes me a paragraph, not 'ok'.";
 
 function validateEntry(text: string): number {
   const count = [...text].length; // code points, not UTF-16 units
